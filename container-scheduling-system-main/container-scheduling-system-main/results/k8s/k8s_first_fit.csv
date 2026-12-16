@@ -1,0 +1,11 @@
+step,method,seed,num_containers,num_nodes,nodes_used,total_interference,migration_count,migration_cost,overloaded_nodes,over_headroom_nodes,reoptimized,solve_time_sec,status
+0,first_fit,42,10,3,2,13.7882,6,1.319502,0,0,True,1.6e-05,Heuristic
+1,first_fit,42,10,3,2,13.8419,2,0.527715,0,0,True,1.1e-05,Heuristic
+2,first_fit,42,10,3,2,13.7882,2,0.45917,0,0,True,1.7e-05,Heuristic
+3,first_fit,42,10,3,2,13.7146,2,0.350098,0,0,True,1e-05,Heuristic
+4,first_fit,42,10,3,2,13.7146,0,0.0,0,0,True,1.1e-05,Heuristic
+5,first_fit,42,10,3,2,13.7146,0,0.0,0,0,True,1e-05,Heuristic
+6,first_fit,42,10,3,2,15.2454,3,0.733896,0,0,True,1e-05,Heuristic
+7,first_fit,42,10,3,2,15.2454,0,0.0,0,0,True,1e-05,Heuristic
+8,first_fit,42,10,3,2,15.0964,2,0.584883,0,0,True,1.8e-05,Heuristic
+9,first_fit,42,10,3,2,18.8381,3,0.767314,0,0,True,1.7e-05,Heuristic

@@ -1,0 +1,11 @@
+step,method,seed,num_containers,num_nodes,nodes_used,total_interference,migration_count,migration_cost,overloaded_nodes,over_headroom_nodes,reoptimized,solve_time_sec,status
+0,ilp_full,42,10,3,3,8.0244,0,0.0,0,0,True,3.393171,Optimal
+1,ilp_full,42,10,3,3,8.0244,0,0.0,0,0,True,1.82315,Optimal
+2,ilp_full,42,10,3,3,8.0244,0,0.0,0,0,True,4.554731,Optimal
+3,ilp_full,42,10,3,3,8.0244,0,0.0,0,0,True,2.313811,Optimal
+4,ilp_full,42,10,3,3,8.0244,0,0.0,0,0,True,2.87448,Optimal
+5,ilp_full,42,10,3,3,8.0244,0,0.0,0,0,True,2.878461,Optimal
+6,ilp_full,42,10,3,3,8.0244,0,0.0,0,0,True,1.303679,Optimal
+7,ilp_full,42,10,3,3,8.0244,0,0.0,0,0,True,2.116219,Optimal
+8,ilp_full,42,10,3,3,8.0244,0,0.0,0,0,True,2.330136,Optimal
+9,ilp_full,42,10,3,3,8.0244,0,0.0,0,0,True,1.772261,Optimal

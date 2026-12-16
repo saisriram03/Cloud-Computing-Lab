@@ -1,0 +1,6 @@
+method,steps,mean_nodes_used,mean_interference,total_migrations,total_migration_cost,total_overloaded_node_steps,reoptimizations,mean_solve_time_sec,max_solve_time_sec
+first_fit,10,2.0,14.6987,20,4.7426,0,10,1e-05,2e-05
+best_fit,10,2.0,15.7606,25,5.6091,0,10,4e-05,9e-05
+ilp_no_interference,10,1.9,15.5563,9,1.6142,0,10,0.15171,1.00986
+ilp_no_migration,10,3.0,7.8651,71,13.4207,0,10,6.41438,10.04268
+ilp_full,10,3.0,8.0244,0,0.0,0,10,2.53601,4.55473

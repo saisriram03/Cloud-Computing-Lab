@@ -1,0 +1,16 @@
+{
+  "_comment": "Synthetic sample pairwise interference matrix for Phase 1 unit tests only. Real measurements are produced in Phase 3.",
+  "mode": "by_profile",
+  "pairs": {
+    "cpu-heavy|cpu-heavy": 2.5,
+    "cpu-heavy|mem-heavy": 0.4,
+    "cpu-heavy|mixed": 1.6,
+    "cpu-heavy|light": 0.2,
+    "mem-heavy|mem-heavy": 2.2,
+    "mem-heavy|mixed": 1.4,
+    "mem-heavy|light": 0.2,
+    "mixed|mixed": 1.5,
+    "mixed|light": 0.1,
+    "light|light": 0.0
+  }
+}

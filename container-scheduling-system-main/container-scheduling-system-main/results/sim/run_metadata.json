@@ -1,0 +1,61 @@
+{
+  "scales": [
+    10,
+    25,
+    50
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "num_steps": 100,
+  "time_limit_seconds": 2,
+  "max_ilp_containers": 25,
+  "interference_source": "proxy",
+  "weights": {
+    "w1_nodes": 10.0,
+    "w2_interference": 2.0,
+    "w3_migration": 5.0
+  },
+  "headroom_ratio": 0.8,
+  "change_threshold": 0.15,
+  "hysteresis_steps": 5,
+  "scalability_probe": {
+    "enabled": true,
+    "scales": [
+      10,
+      15,
+      20,
+      25,
+      35,
+      50
+    ],
+    "num_seeds": 5,
+    "time_limit_seconds": 10
+  },
+  "environment": {
+    "python": "3.12.10",
+    "pulp": "2.9.0",
+    "cpu_count": 16,
+    "workers_used": 12
+  },
+  "total_wall_time_sec": 914.93
+}

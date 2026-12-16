@@ -1,0 +1,24 @@
+{
+  "cluster_workers": [
+    "kind-worker",
+    "kind-worker2",
+    "kind-worker3"
+  ],
+  "logical_node_cpu": 4.0,
+  "logical_node_mem_mib": 4096.0,
+  "headroom_ratio": 0.8,
+  "num_containers": 10,
+  "num_steps": 10,
+  "seed": 42,
+  "settle_seconds": 16.0,
+  "interference_source": "matrix",
+  "matrix_path": "data/measured_interference.json",
+  "weights": {
+    "w1_nodes": 10.0,
+    "w2_interference": 2.0,
+    "w3_migration": 5.0
+  },
+  "change_threshold": 0.15,
+  "hysteresis_steps": 5,
+  "total_wall_time_sec": 7098.79
+}

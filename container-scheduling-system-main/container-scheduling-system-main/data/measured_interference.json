@@ -1,0 +1,141 @@
+{
+  "_comment": "Real pairwise slowdown matrix measured via Docker + stress-ng (Phase 3).",
+  "mode": "by_profile",
+  "measurement_config": {
+    "image": "placement-workload:v1",
+    "cpuset": "0-1",
+    "duration_sec": 6,
+    "repeats": 3
+  },
+  "baseline_bogo_ops_s": {
+    "cpu-heavy": {
+      "cpu": 1693.9233333333334
+    },
+    "mem-heavy": {
+      "vm": 1697.2666666666667
+    },
+    "mixed": {
+      "cpu": 888.41,
+      "vm": 864.2833333333333
+    },
+    "light": {
+      "cpu": 188.74
+    }
+  },
+  "baseline_cv": {
+    "cpu-heavy": 0.0764,
+    "mem-heavy": 0.046,
+    "mixed": 0.0113,
+    "light": 0.0224
+  },
+  "noise_assessment": {
+    "max_baseline_cv": 0.0764,
+    "median_pair_cv": 0.0915,
+    "is_noisy": false,
+    "verdict": "USABLE \u2014 low-to-moderate variance across repeats on pinned CPU slice; measured matrix captures clear contention differences."
+  },
+  "pair_stats": {
+    "cpu-heavy|cpu-heavy": {
+      "slowdown_a_mean": 0.5126,
+      "slowdown_a_std": 0.0155,
+      "slowdown_b_mean": 0.5163,
+      "slowdown_b_std": 0.031,
+      "penalty_mean": 1.0289,
+      "penalty_std": 0.0463,
+      "penalty_cv": 0.045
+    },
+    "cpu-heavy|mem-heavy": {
+      "slowdown_a_mean": 0.4984,
+      "slowdown_a_std": 0.0221,
+      "slowdown_b_mean": 0.5253,
+      "slowdown_b_std": 0.0225,
+      "penalty_mean": 1.0237,
+      "penalty_std": 0.0385,
+      "penalty_cv": 0.0376
+    },
+    "cpu-heavy|mixed": {
+      "slowdown_a_mean": 0.4956,
+      "slowdown_a_std": 0.024,
+      "slowdown_b_mean": 0.5266,
+      "slowdown_b_std": 0.0071,
+      "penalty_mean": 1.0222,
+      "penalty_std": 0.0198,
+      "penalty_cv": 0.0194
+    },
+    "cpu-heavy|light": {
+      "slowdown_a_mean": 0.1169,
+      "slowdown_a_std": 0.0691,
+      "slowdown_b_mean": 0.0,
+      "slowdown_b_std": 0.0,
+      "penalty_mean": 0.1169,
+      "penalty_std": 0.0691,
+      "penalty_cv": 0.5914
+    },
+    "mem-heavy|mem-heavy": {
+      "slowdown_a_mean": 0.5296,
+      "slowdown_a_std": 0.0692,
+      "slowdown_b_mean": 0.565,
+      "slowdown_b_std": 0.0549,
+      "penalty_mean": 1.0946,
+      "penalty_std": 0.1236,
+      "penalty_cv": 0.1129
+    },
+    "mem-heavy|mixed": {
+      "slowdown_a_mean": 0.525,
+      "slowdown_a_std": 0.0735,
+      "slowdown_b_mean": 0.5349,
+      "slowdown_b_std": 0.0408,
+      "penalty_mean": 1.0599,
+      "penalty_std": 0.1107,
+      "penalty_cv": 0.1044
+    },
+    "mem-heavy|light": {
+      "slowdown_a_mean": 0.1537,
+      "slowdown_a_std": 0.054,
+      "slowdown_b_mean": 0.0,
+      "slowdown_b_std": 0.0,
+      "penalty_mean": 0.1537,
+      "penalty_std": 0.054,
+      "penalty_cv": 0.3513
+    },
+    "mixed|mixed": {
+      "slowdown_a_mean": 0.5153,
+      "slowdown_a_std": 0.0276,
+      "slowdown_b_mean": 0.5178,
+      "slowdown_b_std": 0.0335,
+      "penalty_mean": 1.0331,
+      "penalty_std": 0.0514,
+      "penalty_cv": 0.0498
+    },
+    "mixed|light": {
+      "slowdown_a_mean": 0.1932,
+      "slowdown_a_std": 0.0394,
+      "slowdown_b_mean": 0.0,
+      "slowdown_b_std": 0.0,
+      "penalty_mean": 0.1932,
+      "penalty_std": 0.0394,
+      "penalty_cv": 0.2042
+    },
+    "light|light": {
+      "slowdown_a_mean": 0.0424,
+      "slowdown_a_std": 0.0068,
+      "slowdown_b_mean": 0.0462,
+      "slowdown_b_std": 0.0002,
+      "penalty_mean": 0.0886,
+      "penalty_std": 0.007,
+      "penalty_cv": 0.0785
+    }
+  },
+  "pairs": {
+    "cpu-heavy|cpu-heavy": 1.0289,
+    "cpu-heavy|mem-heavy": 1.0237,
+    "cpu-heavy|mixed": 1.0222,
+    "cpu-heavy|light": 0.1169,
+    "mem-heavy|mem-heavy": 1.0946,
+    "mem-heavy|mixed": 1.0599,
+    "mem-heavy|light": 0.1537,
+    "mixed|mixed": 1.0331,
+    "mixed|light": 0.1932,
+    "light|light": 0.0886
+  }
+}

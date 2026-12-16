@@ -1,0 +1,8 @@
+# Pinned Python dependencies
+# PuLP 2.9.0 is pinned because PuLP 4.x changed its API.
+pulp==2.9.0
+PyYAML==6.0.4
+numpy==2.5.5
+matplotlib==3.11.2
+kubernetes==37.0.3
+pytest==9.2.0
